@@ -80,11 +80,13 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0066-plus-one](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0066-plus-one/) | Easy |
 | [0217-contains-duplicate](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0217-contains-duplicate/) | Easy |
+| [0219-contains-duplicate-ii](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0219-contains-duplicate-ii/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0001-two-sum/) | Easy |
 | [0217-contains-duplicate](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0217-contains-duplicate/) | Easy |
+| [0219-contains-duplicate-ii](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0219-contains-duplicate-ii/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -97,4 +99,8 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0217-contains-duplicate](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0217-contains-duplicate/) | Easy |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0219-contains-duplicate-ii](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0219-contains-duplicate-ii/) | Easy |
 <!---LeetCode Topics End-->
