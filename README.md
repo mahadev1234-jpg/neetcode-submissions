@@ -85,16 +85,19 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0001-two-sum/) | Easy |
+| [0202-happy-number](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0202-happy-number/) | Easy |
 | [0217-contains-duplicate](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0219-contains-duplicate-ii/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0066-plus-one](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0066-plus-one/) | Easy |
+| [0202-happy-number](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0202-happy-number/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0202-happy-number](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0202-happy-number/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -103,4 +106,8 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0219-contains-duplicate-ii](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0219-contains-duplicate-ii/) | Easy |
+## Floyd's Cycle Finding Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0202-happy-number](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0202-happy-number/) | Easy |
 <!---LeetCode Topics End-->
