@@ -110,4 +110,16 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0202-happy-number](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0202-happy-number/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0020-valid-parentheses/) | Easy |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0020-valid-parentheses/) | Easy |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0020-valid-parentheses/) | Easy |
 <!---LeetCode Topics End-->
