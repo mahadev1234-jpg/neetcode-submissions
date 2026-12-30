@@ -81,6 +81,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0066-plus-one](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0066-plus-one/) | Easy |
 | [0217-contains-duplicate](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0219-contains-duplicate-ii/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -88,6 +89,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0202-happy-number](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0202-happy-number/) | Easy |
 | [0217-contains-duplicate](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0219-contains-duplicate-ii/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -114,6 +116,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0020-valid-parentheses/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -122,4 +125,8 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0020-valid-parentheses/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 <!---LeetCode Topics End-->
