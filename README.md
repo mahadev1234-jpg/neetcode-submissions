@@ -80,6 +80,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0027-remove-element/) | Easy |
 | [0066-plus-one](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0066-plus-one/) | Easy |
+| [0136-single-number](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0136-single-number/) | Easy |
 | [0217-contains-duplicate](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
@@ -131,4 +132,8 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0136-single-number](https://github.com/mahadev1234-jpg/neetcode-submissions/tree/main/0136-single-number/) | Easy |
 <!---LeetCode Topics End-->
